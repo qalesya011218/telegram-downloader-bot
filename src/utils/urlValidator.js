@@ -2,33 +2,30 @@ const PLATFORM_PATTERNS = [
   {
     name: 'youtube',
     patterns: [
-      /(?:https?:\/\/)?(?:www\.)?youtube\.com\/watch\?v=[\w-]{11}/,
-      /(?:https?:\/\/)?(?:www\.)?youtu\.be\/[\w-]{11}/,
-      /(?:https?:\/\/)?(?:www\.)?youtube\.com\/shorts\/[\w-]{11}/,
-      /(?:https?:\/\/)?(?:www\.)?youtube\.com\/embed\/[\w-]{11}/,
+      /(?:https?:\/\/)?(?:www\.|m\.|music\.)?youtube\.com\//,
+      /(?:https?:\/\/)?youtu\.be\//,
     ],
   },
   {
     name: 'tiktok',
     patterns: [
-      /(?:https?:\/\/)?(?:www\.)?tiktok\.com\/@[\w.-]+\/video\/\d+/,
-      /(?:https?:\/\/)?vm\.tiktok\.com\/[\w]+/,
-      /(?:https?:\/\/)?vt\.tiktok\.com\/[\w]+/,
+      /(?:https?:\/\/)?(?:www\.)?tiktok\.com\//,
+      /(?:https?:\/\/)?vm\.tiktok\.com\//,
+      /(?:https?:\/\/)?vt\.tiktok\.com\//,
     ],
   },
   {
     name: 'facebook',
     patterns: [
-      /(?:https?:\/\/)?(?:www\.)?facebook\.com\/[\w.-]+\/videos\/[\w.-]+/,
-      /(?:https?:\/\/)?(?:www\.)?fb\.watch\/[\w]+/,
-      /(?:https?:\/\/)?(?:www\.)?facebook\.com\/watch\/?\?v=\d+/,
-      /(?:https?:\/\/)?(?:www\.)?facebook\.com\/reel\/[\w.-]+/,
+      /(?:https?:\/\/)?(?:www\.|m\.|web\.)?facebook\.com\//,
+      /(?:https?:\/\/)?(?:www\.)?fb\.watch\//,
+      /(?:https?:\/\/)?(?:www\.)?fb\.com\//,
     ],
   },
   {
     name: 'threads',
     patterns: [
-      /(?:https?:\/\/)?(?:www\.)?threads\.net\/@[\w.-]+\/post\/[\w-]+/,
+      /(?:https?:\/\/)?(?:www\.)?threads\.net\//,
     ],
   },
 ];
