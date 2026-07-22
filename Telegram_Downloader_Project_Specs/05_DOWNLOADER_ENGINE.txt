@@ -1,0 +1,8 @@
+DOWNLOADER ENGINE
+Use yt-dlp.
+Use FFmpeg for merge/conversion.
+Retry failed downloads.
+Support progress callbacks.
+Cache repeated URLs.
+Delete temporary files after success.
+Limit concurrent downloads.

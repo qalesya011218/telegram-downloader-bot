@@ -1,0 +1,9 @@
+BUILD RULES
+Never generate placeholder code.
+Keep SOLID and DRY.
+Use async/await.
+Document public APIs.
+Use environment variables.
+Lint before build.
+Run tests before release.
+Optimize for production.

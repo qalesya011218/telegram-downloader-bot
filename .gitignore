@@ -1,0 +1,12 @@
+node_modules/
+.env
+downloads/*
+!downloads/.gitkeep
+temp/*
+!temp/.gitkeep
+logs/*
+!logs/.gitkeep
+*.db
+*.db-journal
+*.db-wal
+*.db-shm

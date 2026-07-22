@@ -1,0 +1,25 @@
+INLINE MENU
+
+Message:
+Title
+Duration
+Platform
+
+Buttons:
+🎥 MP4
+🎵 MP3
+
+If MP4:
+144p
+240p
+360p
+480p
+720p
+1080p
+Best
+
+If MP3:
+Best Audio
+128 kbps
+192 kbps
+320 kbps

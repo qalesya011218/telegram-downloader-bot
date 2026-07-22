@@ -1,0 +1,15 @@
+DEPLOYMENT
+Generate:
+Dockerfile
+docker-compose.yml
+ecosystem.config.js
+README.md
+install.sh
+update.sh
+backup.sh
+
+Target:
+Ubuntu 24.04
+Node.js 22 LTS
+PM2
+Docker

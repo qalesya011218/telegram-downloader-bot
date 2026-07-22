@@ -1,0 +1,10 @@
+DATABASE
+SQLite.
+
+Tables:
+users(id, telegram_id, username, created_at)
+downloads(id,user_id,url,platform,format,status,size,created_at)
+cache(id,url,file_path,expires_at)
+settings(user_id,language,default_format)
+admins(user_id,role)
+statistics(day,total_downloads,total_users)

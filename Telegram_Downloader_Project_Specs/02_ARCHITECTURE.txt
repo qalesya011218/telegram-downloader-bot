@@ -1,0 +1,26 @@
+ARCHITECTURE
+Use Clean Architecture:
+Presentation
+Application
+Domain
+Infrastructure
+
+Folders:
+src/
+ bot/
+ commands/
+ handlers/
+ services/
+ downloader/
+ queue/
+ cache/
+ database/
+ repositories/
+ utils/
+ config/
+ logger/
+tests/
+docs/
+downloads/
+temp/
+logs/

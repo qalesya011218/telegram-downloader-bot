@@ -1,0 +1,9 @@
+TESTING
+Unit tests.
+Integration tests.
+End-to-end tests.
+Stress test queue.
+Test invalid URLs.
+Test Telegram upload failures.
+Test FFmpeg failures.
+Test cache reuse.

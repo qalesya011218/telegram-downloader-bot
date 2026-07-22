@@ -1,0 +1,14 @@
+BOT FLOW
+Receive URL
+Validate
+Detect platform
+Read metadata
+Show thumbnail/title/duration
+Inline buttons: MP4 / MP3
+If MP4 -> quality menu
+Queue
+Download
+FFmpeg processing if required
+Upload
+Cleanup
+Update statistics

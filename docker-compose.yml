@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: telegram-downloader-bot
+    restart: unless-stopped
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
+      - ADMIN_IDS=${ADMIN_IDS}
+      - MAX_FILE_SIZE_MB=50
+      - MAX_CONCURRENT_DOWNLOADS=2
+      - DOWNLOAD_TIMEOUT_MS=300000
+      - CACHE_TTL_HOURS=24
+      - RATE_LIMIT_MAX=5
+      - RATE_LIMIT_WINDOW_MS=60000
+    volumes:
+      - ./data.db:/app/data.db
+      - ./downloads:/app/downloads
+      - ./temp:/app/temp
+      - ./logs:/app/logs
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+          cpus: '1'

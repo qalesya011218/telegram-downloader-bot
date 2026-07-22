@@ -1,0 +1,16 @@
+SOFTWARE REQUIREMENTS SPECIFICATION
+Goal: Telegram bot that downloads media from supported platforms.
+Functional:
+- Accept supported URLs
+- Show metadata
+- Offer MP4/MP3
+- Download selected format
+- Upload to Telegram
+- Maintain history, cache, queue, admin tools
+Non-functional:
+- Production-ready
+- Modular
+- Secure
+- Fast
+- Maintainable
+- Tested

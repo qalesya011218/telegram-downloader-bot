@@ -1,0 +1,10 @@
+SECURITY
+Validate URL.
+Whitelist supported platforms.
+Rate limit.
+Prevent command injection.
+Prevent path traversal.
+Limit file size.
+Timeout external processes.
+Escape shell arguments.
+Audit logging.
