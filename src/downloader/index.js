@@ -26,13 +26,14 @@ function extractMetadata(url) {
     const args = [
       '--dump-json',
       '--no-download',
-      '--no-warnings',
       '--skip-download',
+      '--extractor-retries', '3',
+      '--impersonate', 'chrome',
       url,
     ];
 
     logger.info(`yt-dlp metadata: ${url}`);
-    const proc = spawn(YTDLP, args, { timeout: 30000 });
+    const proc = spawn(YTDLP, args, { timeout: 60000 });
     let stdout = '';
     let stderr = '';
 
@@ -100,6 +101,8 @@ function downloadMedia(url, formatId, outputPath, onProgress) {
       '--merge-output-format', 'mp4',
       '--no-part',
       '--limit-rate', '50M',
+      '--extractor-retries', '3',
+      '--impersonate', 'chrome',
       url,
     ];
 
@@ -154,6 +157,8 @@ function downloadAudio(url, outputPath, onProgress) {
       '--audio-quality', '0',
       '--no-part',
       '--limit-rate', '50M',
+      '--extractor-retries', '3',
+      '--impersonate', 'chrome',
       url,
     ];
 
